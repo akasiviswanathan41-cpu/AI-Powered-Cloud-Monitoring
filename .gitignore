@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Environment and secrets
+.env
+*.env
+.aws/
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Installation files
+*.deb
+*.zip
+aws/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
